@@ -1,9 +1,14 @@
+import Header from './components/Header';
+
 function App() {
   return (
-    <main style={{ padding: '2rem', textAlign: 'center' }}>
-      <h1>Impulso Sport Store</h1>
-      <p>Indumentaria y equipamiento deportivo de alto rendimiento</p>
-    </main>
+    <>
+      <Header />
+      <main>
+        <h2>Impulso Sport Store</h2>
+        <p>Indumentaria y equipamiento deportivo.</p>
+      </main>
+    </>
   );
 }
 
