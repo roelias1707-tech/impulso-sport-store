@@ -1,12 +1,75 @@
-*,
-*::before,
-*::after {
+* {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background-color: #ffffff;
-  color: #111827;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.navbar-brand {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.navbar-categories {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.navbar-categories a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.navbar-categories a:hover {
+  color: #38bdf8;
+}
+
+.cart-widget {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background-color: #1e293b;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.cart-count {
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.item-list-container {
+  min-height: calc(100vh - 68px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+.greeting-title {
+  font-size: 2rem;
+  font-weight: 700;
 }

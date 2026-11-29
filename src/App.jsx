@@ -1,13 +1,11 @@
-import Header from './components/Header';
+import Navbar from './components/Navbar';
+import ItemListContainer from './components/ItemListContainer';
 
 function App() {
   return (
     <>
-      <Header />
-      <main>
-        <h2>Impulso Sport Store</h2>
-        <p>Indumentaria y equipamiento deportivo.</p>
-      </main>
+      <Navbar />
+      <ItemListContainer greeting="¡Bienvenidos a Impulso Sport Store!" />
     </>
   );
 }

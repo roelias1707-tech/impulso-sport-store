@@ -18,3 +18,8 @@ E-commerce de indumentaria y equipamiento deportivo construido con **React 19** 
 1. Instalar dependencias:
    ```bash
    npm install
+
+## Componentes principales (Pre-entrega 2)
+**Navbar (`src/components/Navbar.jsx`):** barra de navegación con el nombre de la tienda (**Impulso Sport Store**), categorías de productos (`Indumentaria`, `Zapatillas`, `Accesorios`, `Entrenamiento`) e integración de `CartWidget`.
+**CartWidget (`src/components/CartWidget.jsx`):** componente del carrito de compras con ícono y contador de ítems.
+**ItemListContainer (`src/components/ItemListContainer.jsx`):** contenedor principal que recibe el mensaje de bienvenida (`greeting`) por `props` y lo muestra centrado en pantalla.
